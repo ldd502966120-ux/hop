@@ -15,7 +15,7 @@ iPhone version · in App Store review · [1.0.0 release notes](release-notes-1.0
 ## Everyday browsing
 
 - **Sign in and fill forms.** Save website passwords in the system Keychain. Keep an address or billing name on a form card and pick it the next time you need it.
-- **Hop AI.** Connect a compatible local AI assistant on your Mac to open pages, click and fill forms in sites where you are already signed in. Payments, transfers, deletions, sending or publishing content, and local file uploads require your confirmation. Click **Stop AI** whenever you want to take over.
+- **Let your own AI use it.** On Mac and Windows, AI such as Claude or Codex connects to Hop over MCP and can open pages, click and fill forms in sites where you are already signed in. Approve once per computer; actions need no step-by-step confirmation by default, and you can turn on "Ask before sensitive actions" in Settings. Click **Stop AI** whenever you want to take over.
 - **Creator Studio.** Plan your next episode, check your calendar and follow audience trends across connected platforms.
 - **Commerce Studio.** Import store reports to review daily sales, orders and refunds, then look at what each product contributes to profit.
 - **Full-page translation.** Translate the page you are reading and switch back to check the original wording.
@@ -45,10 +45,10 @@ These examples use sample data. Select an image to see it at full size.
 
 <a href="images/forms.jpg"><img src="images/forms.jpg" width="350" alt="A sample work profile for filling forms"></a>
 
-## Install on Mac
+## Install
 
-1. Open the [latest release](https://github.com/ldd502966120-ux/hop/releases/latest) and download **Hop.zip** under **Assets**.
-2. Double-click the ZIP to extract **Hop.app**.
+1. Open the [latest release](https://github.com/ldd502966120-ux/hop/releases/latest) and download under **Assets**: `Hop-Mac.zip` for Mac, `Hop-Windows-x64-setup.exe` for Windows 10 / 11 (arm64 for Snapdragon laptops; if SmartScreen appears choose "More info → Run anyway"), or `Hop-Android.apk` for Android 8.0+ (a plain browser without AI control or workbenches).
+2. On Mac, double-click the ZIP to extract **Hop.app**.
 3. Drag **Hop.app** into **Applications** and open it from there.
 
 ## FAQ
