@@ -8,14 +8,14 @@
 
 <a href="https://github.com/ldd502966120-ux/hop/releases/latest"><img src="images/download.png" width="230" alt="下载最新版 Mac 安装包"></a>
 
-**macOS 26 或更新版本** · Apple 芯片和 Intel Mac 共用一个 ZIP。官网下载即将开通：[hop.800liangshan.com](https://hop.800liangshan.com/)。
+**Mac**（macOS 26 或更新，Apple 芯片和 Intel 通用）· **Windows 10 / 11** · **Android 8.0 或更新**。国内用户可从[官网下载](https://hop.800liangshan.com/download.html)。
 
 iPhone 版 · App Store 审核中 · [1.0.0 发布说明](release-notes-1.0.0.md)
 
 ## 日常上网
 
 - **登录和填表。** 你可以让 Hop浏览器把网站密码保存在系统钥匙串里。常用的姓名、地址和发票抬头可以存成资料卡，下次填表时自己选用。
-- **智多星 AI。** 在 Mac 上接入兼容的本机 AI 助手后，它可以用你已经登录的网站打开页面、点击和填表。付款、转账、删除、发送或发布内容、上传本地文件，都要你先确认。你随时可以点「停止 AI」。
+- **让你自己的 AI 来用。** 在 Mac 和 Windows 上，Claude、Codex 等 AI 通过 MCP 连接 Hop 后，可以用你已经登录的网站打开页面、点击和填表。每台电脑只需批准一次；默认不用逐步确认，也可以在设置里打开「敏感操作前先问我」。你随时可以点「停止 AI」。
 - **创作者工作台。** 从新建一期内容开始，把选题、日历和已接入平台的粉丝走势放在一起看。
 - **电商工作台。** 导入店铺报表，按天看成交额、订单和退款，再查看商品的贡献利润。
 - **整页翻译。** 遇到外语网页，可以翻译当前页面，想核对措辞时再切回原文。
@@ -45,11 +45,13 @@ iPhone 版 · App Store 审核中 · [1.0.0 发布说明](release-notes-1.0.0.md
 
 <a href="images/forms.jpg"><img src="images/forms.jpg" width="350" alt="填写工作资料卡的示例"></a>
 
-## 安装 Mac 版
+## 安装
 
-1. 打开[最新版 Releases](https://github.com/ldd502966120-ux/hop/releases/latest)，在 **Assets** 里下载 **Hop.zip**。
-2. 双击 ZIP 解压，得到 **Hop.app**。
-3. 把 **Hop.app** 拖到「应用程序」，以后从那里打开。
+打开[最新版 Releases](https://github.com/ldd502966120-ux/hop/releases/latest)，在 **Assets** 里下载：
+
+- **Mac：** `Hop-Mac.zip`，双击解压得到 **Hop.app**，拖到「应用程序」。
+- **Windows：** `Hop-Windows-x64-setup.exe`，双击安装。首次运行若出现「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。高通芯片笔记本用 arm64 版。
+- **Android：** `Hop-Android.apk`，安装时按提示允许「安装未知应用」。安卓版是普通浏览器，没有 AI 控制和工作台。
 
 ## 常见问题
 
